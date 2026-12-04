@@ -227,6 +227,29 @@
     "text": "voidwhisper - dark spell sfx void, curse and shadow spell sounds organised by the life of a spell: casts, impacts, unravels, curses, void walls and umbral wards. 203 sounds spell sfx godot unity gamemaker defold unreal rpg maker construct phaser wav ogg itch.io free lite give your void mage a full spellbook of sound. voidwhisper is 203 dark / void / curse spell sounds for rpgs, roguelikes, action, tower-defense and strategy games, organised by the life of a spell: gather charge-ups, releases and a dark nova, projectile fly-bys, void impacts in three sizes, five unravel tiers (up to void meteor and chain unravel), curse damage-over-time ticks, void walls and umbral wards, dispel and fizzle, a 6-step combo ladder, ui-ready cues and 15 seamless sustain loops. 5 variations of most sounds. void_gather_short void_gather_long shadow_bolt_release void_orb_release tendril_release dark_nova umbral_form shadow_bolt_flyby tendril_flyby void_orb_dissipate impact_small impact_medium impact_large unravel_small unravel_medium unravel_large void_meteor chain_unravel curse_onset curse_tick curse_tick_heavy shadow_spread curse_break void_wall umbral_ward dispel fade_out shadow_break cast_fizzle void_combo cooldown_ready skill_learned void_shard_pickup void_storm cursed_ground charge_hold. 28-sound free lite uses the same file names as the full pack. wav 48 khz / 24-bit stereo + ogg vorbis. sounds start within 5 ms."
   },
   {
+    "id": "investigation-desk-paper-foley",
+    "name": "Investigation Desk Paper Foley",
+    "url": "/free-game-sfx/packs/investigation-desk-paper-foley/",
+    "cats": [
+      "items"
+    ],
+    "engines": [
+      "Godot",
+      "Unity",
+      "GameMaker",
+      "Unreal",
+      "Defold",
+      "RPG Maker",
+      "Construct",
+      "Ren'Py",
+      "Phaser"
+    ],
+    "kind": "audio",
+    "free": true,
+    "count": "115 sounds",
+    "text": "investigation desk paper foley 115 paper and desk one-shots for detective games: page turns, folders, envelopes, stamps and a desk drawer. case-file ui interrogation rooms evidence boards. 115 sounds items & loot godot unity gamemaker unreal defold rpg maker construct ren'py phaser wav ogg itch.io gumroad ko-fi free lite 16 sounds paper fold tear slide manila folder envelope pencil pen crumple rubber stamp desk drawer."
+  },
+  {
     "id": "loot-satchel-item-sfx",
     "name": "Loot Satchel - RPG Item & Inventory SFX",
     "url": "/free-game-sfx/packs/loot-satchel-item-sfx/",
@@ -740,7 +763,7 @@
     "kind": "audio",
     "free": true,
     "count": "210 sounds",
-    "text": "jingle soft ui winter holiday ui sfx 210 winter-holiday ui sounds for festive menus, gift shops and seasonal events. hovers clicks gift wrap ornaments reward jingles warm soft deny. 210 sounds ui sounds godot unity gamemaker unreal defold rpg maker construct phaser wav ogg itch.io free lite give your holiday menu a soft bell and a wrapped-gift click. 5 variations of every sound. gift_purchase gift_unwrap ornament_clink cocoa_deny reward_jingle sleigh_shimmer. 48 khz 24-bit stereo wav + ogg. godot 4 and unity helper scripts."
+    "text": "jingle soft ui winter holiday ui sfx 210 winter-holiday ui sounds for festive menus, gift shops and seasonal events. hovers clicks gift wrap ornaments reward jingles warm soft deny. 210 sounds ui sounds godot unity gamemaker unreal defold rpg maker construct phaser wav ogg itch.io free lite give your holiday menu a soft bell and a wrapped-gift click. 5 variations of every sound. gift_purchase gift_unwrap ornament_clink cocoa_deny reward_jingle sleigh_shimmer. 48 khz 24-bit stereo wav + ogg. godot 4 and unity helper scripts. gumroad ko-fi itch.io"
   },
   {
     "id": "meadowkeep-exterior-winter",
@@ -759,6 +782,6 @@
     "kind": "pixel",
     "free": true,
     "count": "508 tiles",
-    "text": "meadowkeep exterior winter snow overlay tileset 16x16 508 winter tiles that swap with meadowkeep exterior on the same grid, plus 4 ambient loops. 508 tiles pixel tilesets godot unity gamemaker rpg maker tiled ogg png gumroad ko-fi free lite 486 static + 22 animated, 94 animation frames, 9 winter autotile sets. packed snow paths, frost sand, ice water, snow-capped roofs, snow trees, snowfall overlay, snowmen, icicles, sled. blizzard wind campfire town murmur ogg loops. godot 4 and tiled project files. same 48-colour palette as meadowkeep exterior."
+    "text": "meadowkeep exterior winter snow overlay tileset 16x16 508 winter tiles that swap with meadowkeep exterior on the same grid, plus 4 ambient loops. 508 tiles pixel tilesets godot unity gamemaker rpg maker tiled ogg png gumroad ko-fi free lite 486 static + 22 animated, 94 animation frames, 9 winter autotile sets. packed snow paths, frost sand, ice water, snow-capped roofs, snow trees, snowfall overlay, snowmen, icicles, sled. blizzard wind campfire town murmur ogg loops. godot 4 and tiled project files. same 48-colour palette as meadowkeep exterior. itch.io"
   }
 ]
