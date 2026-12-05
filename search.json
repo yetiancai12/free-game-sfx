@@ -292,6 +292,29 @@
     "text": "farming tools & crafting sfx 96 cozy work sounds for farming sims, survival-craft and life-sim games. 96 sounds farming & crafting godot unity gamemaker unreal defold rpg maker construct wav ogg itch.io free lite soil hoe dig shovel scoop soil pat plant water seed scatter watering pour watering splash sprout pop wood stone axe chop log split pickaxe on stone rock break harvest scythe swish crop pull fruit pick basket drop workbench hammer hand saw wood plane tool place craft feedback craft complete craft fail tool upgrade same file names in the free lite for the 10 included sounds. wav 48 khz / 24-bit stereo pcm. ogg vorbis, 48 khz stereo. loudness is tiered by action. sounds start within 5 ms."
   },
   {
+    "id": "tallykeep-incremental-sfx",
+    "name": "Tallykeep Incremental SFX",
+    "url": "/free-game-sfx/packs/tallykeep-incremental-sfx/",
+    "cats": [
+      "incremental"
+    ],
+    "engines": [
+      "Godot",
+      "Unity",
+      "GameMaker",
+      "Unreal",
+      "Defold",
+      "RPG Maker",
+      "Construct",
+      "Ren'Py",
+      "Phaser"
+    ],
+    "kind": "audio",
+    "free": true,
+    "count": "140 sounds",
+    "text": "tallykeep incremental sfx 140 incremental / idle-clicker one-shots: combo coin taps, upgrade tiers, buys, denies and prestige stingers. idle games clickers cozy tycoon. 140 sounds incremental / idle godot unity gamemaker unreal defold rpg maker construct ren'py phaser wav ogg itch.io gumroad ko-fi free lite 20 sounds coin tally buy deny upgrade prestige milestone harvest autoclick refund spend."
+  },
+  {
     "id": "squeaklings-creature-sfx",
     "name": "Squeaklings - Cute Creature & Critter Voice SFX",
     "url": "/free-game-sfx/packs/squeaklings-creature-sfx/",
